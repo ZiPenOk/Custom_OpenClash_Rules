@@ -16,3 +16,7 @@ payload:
   - IP-CIDR,3.112.251.25/32
   - IP-CIDR,145.79.143.42/32
   - IP-CIDR,18.179.186.8/32
+
+  # 肉视频CDN
+  - DOMAIN-SUFFIX,lacz71.xyz
+  - DOMAIN-SUFFIX,qutp83.xyz
