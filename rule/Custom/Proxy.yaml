@@ -20,3 +20,6 @@ payload:
   # 肉视频CDN
   - DOMAIN-SUFFIX,lacz71.xyz
   - DOMAIN-SUFFIX,qutp83.xyz
+
+  # istoreos固件下载
+  - DOMAIN-SUFFIX,dl.istoreos.com
