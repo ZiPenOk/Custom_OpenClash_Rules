@@ -13,6 +13,7 @@ payload:
  # - IP-CIDR,145.79.143.42/32
 
 # EasyTier
+  - DOMAIN-SUFFIX,ztet.cc.cd
   - DOMAIN-SUFFIX,easytier.weiai.org.cn
   - DOMAIN-SUFFIX,225284.xyz
   - DOMAIN-SUFFIX,et.sumnight.online
