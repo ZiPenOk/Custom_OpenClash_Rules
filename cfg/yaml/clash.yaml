@@ -510,6 +510,8 @@ rules:
 - "GEOSITE,cn,全球直连"
 - "GEOIP,cn,全球直连"
 - "RULE-SET,Custom_Port_Direct,非标端口"
+- "PROCESS-NAME,easytier-core,全球直连"
+- "PROCESS-NAME,easytier-web,全球直连"
 - "MATCH,漏网之鱼"
 rule-providers:
   Direct:
