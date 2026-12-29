@@ -10,12 +10,6 @@ payload:
   - DOMAIN,mail.574476.xyz
   - DOMAIN-SUFFIX,sh1nyan.qzz.io
   - DOMAIN-SUFFIX,sink-url.cc.cd
-  - IP-CIDR,14.137.230.112/32
-  - IP-CIDR,38.55.99.241/32
-  - IP-CIDR,13.212.154.55/32
-  - IP-CIDR,3.112.251.25/32
-  - IP-CIDR,145.79.143.42/32
-  - IP-CIDR,18.179.186.8/32
 
   # 肉视频CDN
   - DOMAIN-SUFFIX,lacz71.xyz
